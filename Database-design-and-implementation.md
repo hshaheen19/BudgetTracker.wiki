@@ -156,7 +156,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-
+![DB Design](https://github.com/hshaheen19/BudgetTracker/blob/master/db_design.png)
 
 ## Database implementation
 ---
