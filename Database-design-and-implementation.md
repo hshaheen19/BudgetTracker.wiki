@@ -107,16 +107,56 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 ---
 
 :pencil2: *The table can have the following structure*
+## User
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-<h2>User</h2>
-|**user_id** | **INT**|**AUTO_INC**|**ID Associated with each user**|**UNIQUE** | **PRIMARY_KEY**|
-||||||| 
-||||||| 
+| user_id | integer | AUTO_INC | ID of each user | UNIQUE | PRIMARY_KEY |
+| user_name | string | -- | Username of each user | -- | -- |
+| user_email | string | Not Null | Email of each user | UNIQUE | -- |
+| password | string | Not Null | Hashed password of each user | UNIQUE | -- |
+| created_at | timestamp | Not Null | timestamp when user is created | -- | -- |
+
+## Budget
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| budget_id | integer | AUTO_INC | ID of created budget | UNIQUE | PRIMARY_KEY |
+| budget_name | string | Not Null | Name of the budget | UNIQUE | -- |
+| budget_description | string | -- | Description of the budget | -- | -- |
+| budget_amount | decimal | Not Null | Total amount for this budget | -- | -- |
+| start_date | datetime | Not Null | Budget starting date | -- | -- |
+| end_date | datetime | Not Null | Budget ending date | -- | -- |
+| currency_type | string| Not Null | Amount currency type| -- | -- |
+| user_id| integer | Not Null | Foreign Key of user in budget  | -- | FOREIGN_KEY |
+| created_at | timestamp | Not Null | timestamp when budget is created | -- | -- |
+
+## Expense
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| expense_id | integer | AUTO_INC | ID of created budget | UNIQUE | PRIMARY_KEY |
+| expense_name | string | Not Null | Name of the budget | -- | -- |
+| expense_description | string | -- | Description of the category | -- | -- |
+| expense_amount | decimal | Not Null | Amount spent on the expense | -- | -- |
+| expense_date | datetime | Not Null | Expense date | -- | -- |
+| budget_id| integer | Not Null | Foreign Key of budget in expense  | -- | FOREIGN_KEY |
+| category_id | integer | Not Null | Foreign Key of category in expense  | -- | FOREIGN_KEY |
+| created_at | timestamp | Not Null | timestamp when budget is created | -- | -- |
+
+## Category
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| category_id | integer | AUTO_INC | ID of created category| UNIQUE | PRIMARY_KEY |
+| category_name | string | Not Null | Name of the budget | UNIQUE | -- |
+| icon_id | string | Not Null | Icon associated with category | -- | -- |
+| created_at | timestamp | Not Null | timestamp when category is created | -- | -- |
+| modified_at | timestamp | Not Null | timestamp when category is last modified | -- | -- |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+
 
 ## Database implementation
 ---
