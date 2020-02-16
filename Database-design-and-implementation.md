@@ -111,7 +111,8 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
+<h2>User</h2>
+|**user_id** | **INT**|**AUTO_INC**|**ID Associated with each user**|**UNIQUE** | **PRIMARY_KEY**|
 ||||||| 
 ||||||| 
 
