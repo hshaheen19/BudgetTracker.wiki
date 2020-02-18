@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+The budget tracker API offers the functionality of tracking the expenses during a period of time. It can be quite useful especially in the case of travel. This API provides the functionality to create the budget for a specific amount of time, adding expenses to the budget in different categories, creating and editing the categories. Each client can register and make an account to use this service. The client must be authenticated by the API before any activity. A client must provide an amount, time period and budget name to create a budget. In each created budget client than can add the expense which also requires a client to add an amount and date of spending date. A client can also ask the API to get the total spending between two dates, by category or in a single budget. Budget tracker API allows a client to track the budget efficiently.  
 
 ## Main concepts and relations
 ---
