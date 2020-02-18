@@ -137,9 +137,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ---
 
+The API allows users to keep track of his/her expenses. With this API users can create a budget for a time period. In each budget than the user can add expenses according to the category. The user also has the power of creating a new category according to their needs. With the help of this API, the user can see statistics like graphs and tables of his/her spending. It can be for a specific budget, the amount spent during a specific time period or just spending on each category.
 
-
-:pencil2: *Write here your text and draw the diagram*
+![Main Concept](https://github.com/hshaheen19/BudgetTracker/blob/master/MainConcept.png)
 
 
 
