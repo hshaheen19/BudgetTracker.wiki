@@ -221,9 +221,11 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ---
 
+The similar API to my project is SPlitwise API. Although it’s not exactly the same. Splitwise is a bill splitting web and mobile application built to make it easy to split bills with family and friends. It has the same functionality as adding expenses to a budget and categorizing the expenses.
+Its is a REST API, The Splitwise API exposes its backend, allowing applications to access and manipulate data types such as currencies, users, groups, expenses, and friends.
+One of the Splitiwise clients is a Splitwise mobile application. Also, you can use Splitwise through their website. 
+Another similar app is Splittr but their API is not provided but they do the same thing.
 
-
-:pencil2: *Write here your text*
 
 
 
