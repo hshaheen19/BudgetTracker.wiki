@@ -177,10 +177,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 </details>
 
 ---
+As this is a RESTFUL API my two clients will be a browser and a mobile application. There is no change of what part the client can use in both cases the user needs to authenticate through the API after that he/she can use the API without any change provided that the client has implemented the API correctly.
+In the case of a browser, it can be a website and in case of the mobile device, it can be a mobile app. In both cases, user can log in and provided by the functionality to create budget, expenses and categories and the client also provide a way for a user to query his/her statistics and show them in the form of a graph or a table.
+The API will work in any browser (Firefox, Chrome) or any mobile device (Android, IOS). 
 
-
-
-:pencil2: *Write here your text*
 
 
 
