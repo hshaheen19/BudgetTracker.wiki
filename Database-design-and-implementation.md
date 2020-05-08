@@ -111,17 +111,17 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| user_id | integer | AUTO_INC | ID of each user | UNIQUE | PRIMARY_KEY |
+| id | integer | AUTO_INC | ID of each user | UNIQUE | PRIMARY_KEY |
 | user_name | string | -- | Username of each user | -- | -- |
 | user_email | string | Not Null | Email of each user | UNIQUE | -- |
-| password | string | Not Null | Hashed password of each user | UNIQUE | -- |
+| password | string | Not Null | Hashed password of each user | -- | -- |
 | created_at | timestamp | Not Null | timestamp when user is created | -- | -- |
 
 ## Budget
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| budget_id | integer | AUTO_INC | ID of created budget | UNIQUE | PRIMARY_KEY |
+| id | integer | AUTO_INC | ID of created budget | UNIQUE | PRIMARY_KEY |
 | budget_name | string | Not Null | Name of the budget | UNIQUE | -- |
 | budget_description | string | -- | Description of the budget | -- | -- |
 | budget_amount | decimal | Not Null | Total amount for this budget | -- | -- |
@@ -135,7 +135,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| expense_id | integer | AUTO_INC | ID of created budget | UNIQUE | PRIMARY_KEY |
+| id | integer | AUTO_INC | ID of created budget | UNIQUE | PRIMARY_KEY |
 | expense_name | string | Not Null | Name of the budget | -- | -- |
 | expense_description | string | -- | Description of the category | -- | -- |
 | expense_amount | decimal | Not Null | Amount spent on the expense | -- | -- |
@@ -148,7 +148,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| category_id | integer | AUTO_INC | ID of created category| UNIQUE | PRIMARY_KEY |
+| id | integer | AUTO_INC | ID of created category| UNIQUE | PRIMARY_KEY |
 | category_name | string | Not Null | Name of the budget | UNIQUE | -- |
 | icon_id | string | Not Null | Icon associated with category | -- | -- |
 | created_at | timestamp | Not Null | timestamp when category is created | -- | -- |
