@@ -296,6 +296,24 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
+There are a total of five resources, I will try to address how they are following the rest principles
+
+**Addressability**:
+
+All of my resources are addressable using URI, For example, the API to get the collection of budgets by a user is /api/users/{user}/budgets/ and “user” is the unique user name, I can just call this API from a browser or any API testing platform like POSTMEN, I will get my response in JSON format and it’s the same for all other API’s. 
+
+**Uniform Interface**:
+
+In all my API’s the methods are uniform I am using GET for information retrieval, POST to create a new object, PUT to edit the already existing object, and DELETE to delete them. It’s the same for all resources so the client has uniformity.
+
+**Connectedness**:
+I am using hypermedia links in my responses so if the client wants to dynamically navigate to a resource it can by traversing the hypermedia links. For example, from my entry point I can get the link of all users, which will lead me to the user list having links to each user that will lead to their budget and so on.
+
+**Statelessness**:
+My API’s are completely stateless, the client needs to call them to get the latest state of the database. Every time a call is made it need certain parameters to get the information nothing is saved on the server-side, the client is responsible for these parameters to get the response.
+
+For protocol semantics, I am using proper status codes for responses Like 404 for an object that doesn’t exist, 415 to the invalid request body. The client will have a proper understanding if something is not going well. As described above my APIs are uniform and following a proper protocol where PUT is used for edit, DELETE is used for deleting and so on. And this information can also be found in the profile.
+
 
 
 ## Resources allocation
