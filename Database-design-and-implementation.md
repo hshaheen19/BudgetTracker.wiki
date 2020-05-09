@@ -122,7 +122,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | integer | AUTO_INC | ID of created budget | UNIQUE | PRIMARY_KEY |
-| budget_name | string | Not Null | Name of the budget | UNIQUE | -- |
+| budget_name | string | Not Null | Name of the budget | -- | -- |
 | budget_description | string | -- | Description of the budget | -- | -- |
 | budget_amount | decimal | Not Null | Total amount for this budget | -- | -- |
 | start_date | datetime | Not Null | Budget starting date | -- | -- |
