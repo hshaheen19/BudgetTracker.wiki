@@ -112,7 +112,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | integer | AUTO_INC | ID of each user | UNIQUE | PRIMARY_KEY |
-| user_name | string | -- | Username of each user | -- | -- |
+| user_name | string | -- | Username of each user | UNIQUE  | -- |
 | user_email | string | Not Null | Email of each user | UNIQUE | -- |
 | password | string | Not Null | Hashed password of each user | -- | -- |
 | created_at | timestamp | Not Null | timestamp when user is created | -- | -- |
