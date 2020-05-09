@@ -165,11 +165,11 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|/api/users | Get the collection of users | -- | -- | Add a new user | -- | 
+|/api/users/{user} | Get the given user | Edit the given user | -- | -- | Delete the given user|  
+|/api/users/{user}/budgets | Get the collection of budgets for a given user | -- | -- | Add a new budget for a given user | -- |  
+|/api/users/{user}/budgets/{budget} | Get a given budget for a user | Edit the given budget | -- | Add a expense in a given budget| Delete the given budget| 
+|/api/users/{user}/budgets/{budget}/{expense} | Get the given expense | Edit the given expense | -- | -- | Delete the given expense|  
 
 
 
