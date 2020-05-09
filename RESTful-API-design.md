@@ -117,12 +117,15 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
-
+|user collection       | /api/users   | for user collection, can add new user or get the list of users |
+|user item             | /api/users/{user} | for user item, can get, edit or delete the user|
+|budgets by user       | /api/users/{user}/budgets | for user's budget collection, can add new budget or get the collection|
+| budget               | /api/users/{user}/budgets/{budget} | for budget item, can get, edit or delete the budget and also add a new expense|
+| expense              | /api/users/{user}/budgets/{budget}/{expense} | for expense item, can get, edit or delete the expense|
 
 :pencil2: *Draw here your state machine diagram*
 
+![](https://github.com/hshaheen19/BudgetTracker/blob/master/state_diagram.pdf)
 
 
 ## Uniform interface
