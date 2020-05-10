@@ -75,6 +75,14 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|/api/users | Get the collection of users | -- | -- | Add a new user | -- | 
+|/api/users/{user} | Get the given user | Edit the given user | -- | -- | Delete the given user|  
+|/api/users/{user}/budgets | Get the collection of budgets for a given user | -- | -- | Add a new budget for a given user | -- |  
+|/api/users/{user}/budgets/{budget} | Get a given budget for a user | Edit the given budget | -- | Add a expense in a given budget| Delete the given budget| 
+|/api/users/{user}/budgets/{budget}/{expense} | Get the given expense | Edit the given expense | -- | -- | Delete the given expense|  
+
 
 
 
