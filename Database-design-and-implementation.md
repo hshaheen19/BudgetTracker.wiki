@@ -115,7 +115,6 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 | user_name | string | -- | Username of each user | UNIQUE  | -- |
 | user_email | string | Not Null | Email of each user | UNIQUE | -- |
 | password | string | Not Null | Hashed password of each user | -- | -- |
-| created_at | timestamp | Not Null | timestamp when user is created | -- | -- |
 
 ## Budget
 
@@ -129,7 +128,6 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 | end_date | datetime | Not Null | Budget ending date | -- | -- |
 | currency_type | string| Not Null | Amount currency type| -- | -- |
 | user_id| integer | Not Null | Foreign Key of user in budget  | -- | FOREIGN_KEY |
-| created_at | timestamp | Not Null | timestamp when budget is created | -- | -- |
 
 ## Expense
 
@@ -142,7 +140,6 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 | expense_date | datetime | Not Null | Expense date | -- | -- |
 | budget_id| integer | Not Null | Foreign Key of budget in expense  | -- | FOREIGN_KEY |
 | category_id | integer | Not Null | Foreign Key of category in expense  | -- | FOREIGN_KEY |
-| created_at | timestamp | Not Null | timestamp when budget is created | -- | -- |
 
 ## Category
 
@@ -156,7 +153,7 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![DB Design](https://github.com/hshaheen19/BudgetTracker/blob/master/db_design.png)
+![DB design](https://github.com/hshaheen19/BudgetTracker/blob/master/design/db_design.png)
 
 ## Database implementation
 ---
