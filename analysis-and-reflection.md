@@ -78,6 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+The first thing would be to add expense categories, which was in start, the plan to do but I dropped them because of the workload, the categories will certainly improve the API. Another thing would be splitting the budget between multiple users instead of having a budget for one user If users can share the budget and add expenses there.
 
 
 ## Lessons learnt
@@ -117,6 +118,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
+The first thing would be, I should have done it as a team because for an individual this was a lot of work to do, exercises plus all the documentation and coding, I enjoyed he API’s implementation part and using hypermedia, writing test cases, it was new for me and I learned a lot. But due to the current situation, it took me some time to adjust to the current working environment and I missed a lot of deadlines and it was not good in the end.
 
 
 ## Comments about the project
@@ -156,6 +158,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+It was not as difficult, but it was a lot of work to write hypermedia documentation and I took a lot of time. As for implementation even though it was challenging sometimes but I liked doing it. I am not sure about the easiest part every part has their difficulties. 
 
 
 ## Comments about the course
@@ -194,6 +197,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+The overall course is very well structured, the only problem I had was as I was doing it individually it was a lot of work, It was also due to corona situation as the university was closed and I missed most of the deadlines. But I think still it’s a lot for an individual person to do.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
