@@ -124,7 +124,7 @@ You can get a maximum of 2.5 points after completing this section.
 | expense              | /api/users/{user}/budgets/{budget}/{expense} | for expense item, can get, edit or delete the expense|
 
 :pencil2: *Draw here your state machine diagram*
-![](https://github.com/hshaheen19/BudgetTracker/blob/master/state_diagram.jpg)
+![StateDiagram](https://github.com/hshaheen19/BudgetTracker/blob/master/design/state_diagram.png)
 
 
 ## Uniform interface
