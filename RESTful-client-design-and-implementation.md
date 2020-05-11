@@ -75,7 +75,8 @@ You can get a maximum of 1.0 points in this section:
 
 </details>
 
----
+My API is designed to keep track of user budgets. With the help of my API, the client can keep track of users, a list of budgets associated with each user, and expenses present in a single budget. The client has the power of creating a User, creating several budgets for a single user, and a list of expenses for a single budget. The API also provides client, the functionality to edits and delete. 
+
 
 ### Functional requirements
 
@@ -110,7 +111,8 @@ You can get a maximum of 2.0 points in this section:
 
 </details>
 
----
+![Use cases](https://github.com/hshaheen19/BudgetTracker/blob/master/design/use_case.jpg)
+As described above my API has the functionality to manage users, budgets, and expenses and in my diagram all the functionality is shown and which API's exactly does what function. 
 
 
 
@@ -133,9 +135,6 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 </details>
 
----
-
----
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.5 points)</strong>
@@ -154,6 +153,9 @@ You can get a maximum of 1.5 points in this section:
 ---
 
 :pencil2: *Add your diagrams here*
+
+The numbers represent the screen numbers 
+![screens](https://github.com/hshaheen19/BudgetTracker/blob/master/design/Screens.jpg)
 
 ### Screen workflow
 
@@ -191,6 +193,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
+
+The diagram is the same as last one i have added arrow to show the forward flow, Just to clarify client can go back to previous screen to even though it is not shown
+
+![](https://github.com/hshaheen19/BudgetTracker/blob/master/design/screens%20Flow.jpg)
 
 ## Client implementation
 
